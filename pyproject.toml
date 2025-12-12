@@ -52,7 +52,7 @@ packages = [
 [tool.poetry.dependencies]
 python = "^3.9"
 plum-dispatch = "^2.5.2"
-jax = {version = "^0.8.0", extras = ["tpu"]}
+jax = {version = "^0.8.0", extras = ["cuda"]}
 equinox = "^0.12.2"
 
 [tool.poetry.group.dev.dependencies]
